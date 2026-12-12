@@ -71,6 +71,8 @@ Replace the placeholder in the project's `.svelte` file, using this layout. Drop
 
 Confirm `title`, `description`, `tags` and `picture` still fit what the user said. Tags must be keys of `colorCodes` in `src/lib/TagColors.js`. Suggest changes to an existing entry and wait for a yes before making them.
 
+`tabTitle` is the short title for search results. Add one if `title` plus " | Ali Almiskeen" is over 60 characters or does not say what the project is.
+
 `share` is the 1200x627 picture LinkedIn shows, in `static/share/`. Leave it out if there is none, and `picture` is used.
 
 `description` is the text search engines and LinkedIn show: 120 to 155 characters, only facts from the page, different from every other project.

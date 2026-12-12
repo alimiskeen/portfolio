@@ -56,7 +56,7 @@ The only source is `colorCodes` in `src/lib/TagColors.js`. Import it. Never copy
 
 ## 4. Type
 
-One family everywhere: `'Kode Mono', monospace`, loaded from Google Fonts in `+layout.svelte` with weights 400 to 700. It is inherited, so do not set `font-family`. Buttons need `font: inherit`.
+One family everywhere: `'Kode Mono', monospace`, served from `src/lib/fonts` by `+layout.svelte` with weights 400 to 700. The file has basic Latin letters only. It is inherited, so do not set `font-family`. Buttons need `font: inherit`.
 
 | Element           | Size                                                          | Weight | Notes                                                                 |
 | ----------------- | ------------------------------------------------------------- | ------ | --------------------------------------------------------------------- |
@@ -126,9 +126,9 @@ Shadows: the sand glow on card hover, and `0 1rem 3rem rgb(0 0 0 / 12%)` under a
 - Name the material, the tool, the number. Avoid words like "innovative" or "passionate".
 - Never invent facts, figures or roles. Ask the user.
 - Use sentence case for new headings. Nav labels are one or two words.
-- Browser tab titles: `Ali's <Page>`, or `Project: <title>` for projects. Every page needs one.
-- Put `src/lib/Meta.svelte` on every page. It writes the tab title, the search description and the tags LinkedIn reads for its preview card.
-- `shareTitle` is the headline on LinkedIn. Use my full name there, since people see it away from the site.
+- Browser tab titles also show in search results: my full name plus the subject, 60 characters at most. Projects use `<title> | Ali Almiskeen`. If that is too long or vague, add a short `tabTitle` in `projectDatabase.js`.
+- Put `src/lib/Meta.svelte` on every page. It writes the tab title, the search description, the canonical link (the one address search engines should list) and the tags LinkedIn reads for its preview card.
+- `shareTitle` is the headline on LinkedIn, with my full name. Leave it out if the tab title works there too.
 - Share pictures are 1200x627 JPGs in `static/share/`: cream background, title on the left, whole photo on the right, my name at the bottom. Pages without their own use the rover one. A project without a `share` uses its `picture`, which LinkedIn may crop.
 - Every page also needs its own search description: 120 to 155 characters saying what is on the page. Projects keep theirs in `projectDatabase.js`.
 
@@ -159,7 +159,7 @@ Starting point for a new page:
 	import Meta from '$lib/Meta.svelte';
 </script>
 
-<Meta title="Ali's Page" shareTitle="Ali Almiskeen's Page" description="What is on this page." />
+<Meta title="Ali Almiskeen's Page" description="What is on this page." />
 
 <main>
 	<h1>Page title</h1>
@@ -193,4 +193,4 @@ For a project page, use the template in `.claude/skills/project-writeup/SKILL.md
 3. No sideways scrolling at 320px and 375px, and it looks right at 1280px.
 4. Tab through it: everything clickable is reachable and visibly focused.
 5. Text meets the contrast rule in section 2.
-6. The page uses `Meta` with its own title, share title and description, and has one `h1` and useful alt text.
+6. The page uses `Meta` with its own title and description, and has one `h1` and useful alt text.

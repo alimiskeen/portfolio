@@ -5,7 +5,7 @@
 </script>
 
 <Meta
-	title="Project: {data.title}"
+	title="{data.tabTitle ?? data.title} | Ali Almiskeen"
 	shareTitle="{data.title} | Ali Almiskeen"
 	description={data.description}
 	image={data.share ?? data.picture}

@@ -9,12 +9,14 @@ import Rgb from './Rgb.svelte';
 import Perching from './Perching.svelte';
 import Designs from './Designs.svelte';
 
+/** `tabTitle` is the title in search results and the browser tab, when `title` is too long or vague. */
 export const projects = {
 	portfolio: {
 		url: 'portfolio',
 		description:
 			'How I built this portfolio with HTML, CSS, JavaScript and Svelte, what I learned along the way, and how AI tools helped me finish it.',
 		title: 'This Website!',
+		tabTitle: 'How I Built This Website',
 		tags: ['CS', 'GD', 'AI'],
 		picture: '/code-snippit.png',
 		share: '/share/portfolio.jpg',
@@ -45,6 +47,7 @@ export const projects = {
 		description:
 			'A desk stand that holds a phone upright while it charges wirelessly. One version holds the phone on a ledge, the other with magnets.',
 		title: 'Wireless Charger phone stand',
+		tabTitle: 'Wireless Charger Phone Stand',
 		tags: ['ME', 'ID', 'BLZ'],
 		picture: '/20230523_220003.jpg',
 		share: '/share/charger.jpg',
@@ -55,6 +58,7 @@ export const projects = {
 		description:
 			'A compact ballast system that lets a drone travel underwater. A one-way chain drives a syringe, and an encoder tracks how much water it holds.',
 		title: 'Ballast System using a one-way chain and a syringe',
+		tabTitle: 'One-Way Chain Syringe Ballast System',
 		tags: ['ME'],
 		picture: '/syringe.jpg',
 		share: '/share/ballast.jpg',
@@ -75,6 +79,7 @@ export const projects = {
 		description:
 			'A design for a four-propeller drone that flies and travels underwater. Four syringes take in water to sink, then shift it to keep the drone level.',
 		title: 'Development of an Unmanned Aerial-Aquatic Drone with Buoyancy Control',
+		tabTitle: 'Aerial-Aquatic Drone with Buoyancy Control',
 		tags: ['ME'],
 		picture: '/Capture1.jpg',
 		share: '/share/aquatic.jpg',
@@ -85,6 +90,7 @@ export const projects = {
 		description:
 			'A room ceiling covered in LED strips, where every light can be set to its own color. It runs moving patterns and can react to live stream events.',
 		title: 'RGB Ceiling Project',
+		tabTitle: 'RGB LED Ceiling Project',
 		tags: ['ME', 'CS'],
 		picture: '/IMG_20200411_224951.jpg',
 		share: '/share/rgb.jpg',
@@ -96,6 +102,7 @@ export const projects = {
 			'A six-propeller drone designed to grip a power line and recharge from it. It collects over 120 times more power than the version before it.',
 		title:
 			'Design and Evaluation of an Enhanced Perching Hexacopter Drone for Harvesting Energy from Power Lines',
+		tabTitle: 'Perching Hexacopter Drone for Power Lines',
 		tags: ['ME', 'CS'],
 		picture: '/gghgfhf.jpg',
 		share: '/share/perching.jpg',

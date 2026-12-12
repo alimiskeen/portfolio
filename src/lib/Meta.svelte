@@ -1,22 +1,27 @@
 <script>
 	import { page } from '$app/stores';
+	import { SITE } from '$lib/site.js';
 
 	/** @type {string} */
 	export let title;
 	/** @type {string} */
 	export let description;
-	/** The headline LinkedIn shows, where "Ali's" alone would not say who Ali is. */
+	/** The headline LinkedIn shows, when it should differ from the title. */
 	export let shareTitle = title;
 	/** Path in static/, ideally 1200x627. */
 	export let image = '/share/home.jpg';
+
+	// Vercel also serves /Work and /index.html, so point those copies at the real page
+	$: url = SITE + $page.url.pathname.toLowerCase().replace(/index\.html$/, '');
 </script>
 
 <svelte:head>
 	<title>{title}</title>
 	<meta name="description" content={description} />
+	<link rel="canonical" href={url} />
 	<meta property="og:type" content="website" />
 	<meta property="og:title" content={shareTitle} />
 	<meta property="og:description" content={description} />
-	<meta property="og:url" content={$page.url.origin + $page.url.pathname} />
-	<meta property="og:image" content={$page.url.origin + image} />
+	<meta property="og:url" content={url} />
+	<meta property="og:image" content={SITE + image} />
 </svelte:head>

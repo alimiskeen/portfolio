@@ -1,6 +1,7 @@
 <script>
 	import { afterNavigate } from '$app/navigation';
 	import { page } from '$app/stores';
+	import font from '$lib/fonts/kode-mono.woff2';
 
 	const links = [
 		{ href: '/', label: 'Home' },
@@ -58,18 +59,21 @@
 </footer>
 
 <svelte:head>
-	<link rel="preconnect" href="https://fonts.googleapis.com" />
-	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous" />
-	<link
-		href="https://fonts.googleapis.com/css2?family=Kode+Mono:wght@400..700&display=swap"
-		rel="stylesheet"
-	/>
+	<link rel="preload" href={font} as="font" type="font/woff2" crossorigin="anonymous" />
 	<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
 	<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
 	<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
 </svelte:head>
 
 <style>
+	/* Basic Latin only. Accented Eastern European letters and the like would need another file. */
+	@font-face {
+		font-family: 'Kode Mono';
+		font-weight: 400 700;
+		font-display: swap;
+		src: url('$lib/fonts/kode-mono.woff2') format('woff2');
+	}
+
 	:global(body) {
 		background-color: #fff8e8;
 		margin: 0;

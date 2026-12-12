@@ -38,10 +38,27 @@
 </script>
 
 <Meta
-	title="Ali's Portfolio"
+	title="Ali Almiskeen | Mechanical Engineer and Designer"
 	shareTitle="Ali Almiskeen, mechanical engineer and designer"
 	description="I’m Ali Almiskeen, a mechanical engineer and designer. See the robots and drones I’ve worked on, my work history, and how to get in touch."
 />
+
+<!-- Tells search engines who the site is about, and which profiles are mine -->
+<svelte:head>
+	<script type="application/ld+json">
+		{
+			"@context": "https://schema.org",
+			"@type": "Person",
+			"@id": "https://alimiskeen.com/#person",
+			"name": "Ali Almiskeen",
+			"alternateName": "Ali A. Almiskeen",
+			"url": "https://alimiskeen.com/",
+			"jobTitle": "Mechanical engineer and designer",
+			"alumniOf": { "@type": "CollegeOrUniversity", "name": "University of Utah" },
+			"sameAs": ["https://www.linkedin.com/in/alialmiskeen", "https://github.com/alimiskeen"]
+		}
+	</script>
+</svelte:head>
 
 <main>
 	<header>

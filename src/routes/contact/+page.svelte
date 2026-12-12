@@ -49,7 +49,7 @@
 </script>
 
 <Meta
-	title="Ali's Contact"
+	title="Contact Ali Almiskeen | Mechanical Engineer"
 	shareTitle="Contact Ali Almiskeen"
 	description="Contact Ali Almiskeen, a mechanical engineer and designer. Call, email or read my resume. Ask me about a project, a part or a job."
 />

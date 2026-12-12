@@ -26,7 +26,7 @@
 </script>
 
 <Meta
-	title="Ali's Work"
+	title="Engineering Projects by Ali Almiskeen"
 	shareTitle="Ali Almiskeen's Projects"
 	description="Engineering and design projects by Ali Almiskeen, including a carbon fiber rover suspension, an aerial-aquatic drone and a perching hexacopter."
 />

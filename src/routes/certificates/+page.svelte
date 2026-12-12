@@ -26,8 +26,7 @@
 </script>
 
 <Meta
-	title="Ali's Certificates"
-	shareTitle="Ali Almiskeen's Certificates"
+	title="Ali Almiskeen's Certificates"
 	description="Ali Almiskeen’s Udemy certificates in design thinking, web development and Python programming, each with a link to verify it."
 />
 

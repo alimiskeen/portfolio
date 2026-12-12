@@ -4,7 +4,7 @@
 </script>
 
 <Meta
-	title="Ali's Resume"
+	title="Ali Almiskeen's Resume | Mechanical Engineer"
 	shareTitle="Ali Almiskeen's Resume"
 	description="Resume of Ali Almiskeen, a mechanical engineer who has worked at LAM Research, Consolidated Precision Products and Collins Aerospace. View or download it."
 />
