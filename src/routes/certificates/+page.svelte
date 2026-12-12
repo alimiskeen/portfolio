@@ -1,3 +1,7 @@
+<svelte:head>
+	<title>Ali's Certificates</title>
+</svelte:head>
+
 <div>
 	<h1>Nothing yet</h1>
 </div>

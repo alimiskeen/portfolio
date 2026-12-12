@@ -10,9 +10,9 @@
 	const dispatch = createEventDispatcher();
 </script>
 
-<!-- svelte-ignore a11y-click-events-have-key-events -->
-<!-- svelte-ignore a11y-no-static-element-interactions -->
-<div
+<button
+	type="button"
+	aria-pressed={selected}
 	class="envelope"
 	class:selected
 	style="--main-color: {colorCodes[category].mainColor}; --secondary-color: {colorCodes[category]
@@ -23,15 +23,15 @@
 	}}
 >
 	{colorCodes[category].name}
-</div>
+</button>
 
 <style>
 	.envelope {
-		border-color: var(--main-color);
-		color: var(--main-color);
-		display: inline-block;
+		background: none;
+		color: black;
+		font: inherit;
 		padding: 5px 10px;
-		border: solid 2px;
+		border: solid 2px var(--main-color);
 		border-radius: 20px;
 		margin: 10px;
 		user-select: none;

@@ -1,5 +1,4 @@
 <script>
-	import { colorCodes } from '$lib/TagColors.js';
 	import LargeTags from './LargeTags.svelte';
 	export let data;
 </script>
@@ -20,7 +19,9 @@
 
 <hr />
 
-<svelte:component this={data.page} />
+<div class="writeup">
+	<svelte:component this={data.page} />
+</div>
 
 <style>
 	.header {
@@ -29,6 +30,45 @@
 		text-align: center;
 	}
 	.header h1 {
-		font-size: 3em;
+		font-size: min(3em, 12vw);
+	}
+
+	/* :global because the write-ups in src/lib/projects are separate components */
+	.writeup :global(article) {
+		width: min(100% - 2rem, 45rem);
+		margin: 2em auto 5em;
+		line-height: 1.6;
+	}
+	.writeup :global(.summary) {
+		font-size: 1.2em;
+	}
+	.writeup :global(a) {
+		color: rgb(114, 4, 4);
+	}
+	.writeup :global(figure) {
+		margin: 2em 0;
+	}
+	.writeup :global(img),
+	.writeup :global(iframe) {
+		display: block;
+		width: 100%;
+		height: auto;
+		border-radius: 10px;
+	}
+	.writeup :global(iframe) {
+		aspect-ratio: 16 / 9;
+		border: 0;
+	}
+	.writeup :global(figcaption) {
+		margin-top: 0.5rem;
+	}
+	.writeup :global(.gallery) {
+		display: grid;
+		grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
+		gap: 2rem 1rem;
+		margin: 2em 0;
+	}
+	.writeup :global(.gallery figure) {
+		margin: 0;
 	}
 </style>

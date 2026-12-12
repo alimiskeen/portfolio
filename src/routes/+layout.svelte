@@ -1,61 +1,27 @@
 <script>
-	// @ts-nocheck
-
 	import { page } from '$app/stores';
 
-	let homeHover = true;
-	let workHover = true;
-	let resumeHover = true;
-	let contactHover = true;
-	let certHover = true;
+	const links = [
+		{ href: '/', label: 'Home' },
+		{ href: '/work', label: 'Work' },
+		{ href: '/resume', label: 'Resume' },
+		{ href: '/certificates', label: 'Certificates' },
+		{ href: '/contact', label: 'Contact me!' }
+	];
 </script>
 
 <nav>
-	<a
-		href="/"
-		class="navlink {$page.url.pathname === '/' ? 'current' : ''}"
-		on:mouseenter={() => (homeHover = false)}
-		on:mouseleave={() => (homeHover = true)}
-		><span class:hovering={homeHover}>[</span>
-		Home
-		<span class:hovering={homeHover}>]</span></a
-	>
-	<a
-		href="/work"
-		class="navlink {$page.url.pathname === '/work' ? 'current' : ''}"
-		on:mouseenter={() => (workHover = false)}
-		on:mouseleave={() => (workHover = true)}
-		><span class:hovering={workHover}>[</span>
-		Work
-		<span class:hovering={workHover}>]</span></a
-	>
-	<a
-		href="/resume"
-		class="navlink {$page.url.pathname === '/resume' ? 'current' : ''}"
-		on:mouseenter={() => (resumeHover = false)}
-		on:mouseleave={() => (resumeHover = true)}
-		><span class:hovering={resumeHover}>[</span>
-		Resume
-		<span class:hovering={resumeHover}>]</span></a
-	>
-	<a
-		href="/certificates"
-		class="navlink {$page.url.pathname === '/contact' ? 'current' : ''}"
-		on:mouseenter={() => (certHover = false)}
-		on:mouseleave={() => (certHover = true)}
-		><span class:hovering={certHover}>[</span>
-		Certificates
-		<span class:hovering={certHover}>]</span></a
-	>
-	<a
-		href="/contact"
-		class="navlink {$page.url.pathname === '/contact' ? 'current' : ''}"
-		on:mouseenter={() => (contactHover = false)}
-		on:mouseleave={() => (contactHover = true)}
-		><span class:hovering={contactHover}>[</span>
-		Contact me!
-		<span class:hovering={contactHover}>]</span></a
-	>
+	{#each links as { href, label }}
+		<a
+			{href}
+			class="navlink"
+			class:current={$page.url.pathname === href || $page.url.pathname.startsWith(href + '/')}
+		>
+			<span class="bracket">[</span>
+			{label}
+			<span class="bracket">]</span>
+		</a>
+	{/each}
 
 	<span class="name">Ali A. Almiskeen</span>
 </nav>
@@ -64,7 +30,7 @@
 
 <svelte:head>
 	<link rel="preconnect" href="https://fonts.googleapis.com" />
-	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous" />
 	<link
 		href="https://fonts.googleapis.com/css2?family=Kode+Mono:wght@400..700&display=swap"
 		rel="stylesheet"
@@ -84,6 +50,7 @@
 
 	nav {
 		backdrop-filter: blur(5px);
+		box-sizing: border-box;
 		width: 100%;
 		padding: 1em 1rem;
 		position: sticky;
@@ -113,7 +80,12 @@
 		color: #414d38;
 	}
 
-	.hovering {
+	.bracket {
 		visibility: hidden;
+	}
+
+	.navlink:hover .bracket,
+	.navlink:focus-visible .bracket {
+		visibility: visible;
 	}
 </style>

@@ -14,7 +14,7 @@
 	 */
 	let search = [];
 
-	// adds a dicipline to the search array to be used by each ProjectCard if the CategorySelector is clicked
+	// adds a discipline to the search array to be used by each ProjectCard if the CategorySelector is clicked
 	function searchAdjustment(event) {
 		if (event.detail.selected) {
 			search = [...search, event.detail.category];
@@ -26,14 +26,17 @@
 
 <svelte:head>
 	<title>Ali's Work</title>
-	<meta property='og:title' content="Ali Almiskeen's Projects" />
-	<meta property='og:description' content="a page with some of Ali Almiskeen's projects and design work." />
+	<meta property="og:title" content="Ali Almiskeen's Projects" />
+	<meta
+		property="og:description"
+		content="a page with some of Ali Almiskeen's projects and design work."
+	/>
 </svelte:head>
 
 <h1 class="work-title">Work and Design</h1>
 
 <div class="filter">
-	<span>Specify a dicipline: </span>
+	<span>Specify a discipline: </span>
 	{#each categories as category}
 		<CategorySelector {category} on:selected={searchAdjustment} />
 	{/each}
@@ -63,9 +66,9 @@
 		width: 90%;
 	}
 	.filter {
+		box-sizing: border-box;
 		width: 100%;
-		padding-left: 5rem;
-		padding-right: 5rem;
+		padding: 0 clamp(1rem, 8vw, 5rem);
 		margin-bottom: 1rem;
 	}
 	span {

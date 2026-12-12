@@ -2,7 +2,7 @@
 	import Tags from './Tags.svelte';
 
 	export let url = '#';
-	export let picture = '/robot.jpg';
+	export let picture;
 	export let title = 'Not a project!';
 	export let tags = ['ID', 'ME', 'CS'];
 
@@ -15,7 +15,7 @@
 
 	for (let current of search) {
 		if (!tags.includes(current)) {
-			hidden = true; // hide this card if the dicipline searched is not in this project
+			hidden = true; // hide this card if the discipline searched is not in this project
 		}
 	}
 
@@ -29,8 +29,7 @@
 
 <a href="/work/{url}">
 	<div class="card" class:hidden {title}>
-		<!-- svelte-ignore a11y-img-redundant-alt -->
-		<img src={picture} alt="image" class="image" />
+		<img src={picture} alt="" class="image" />
 
 		<h3 class="title">{cardTitle}</h3>
 
@@ -44,13 +43,13 @@
 
 <style>
 	.card {
-		width: 20em;
+		width: min(20em, 88vw);
 		height: 15em;
 		border-radius: 1em;
 		overflow: hidden;
 		margin: auto;
 		position: relative;
-		margin: 2em;
+		margin: 2em min(2em, 4vw);
 		transition: transform 0.2s;
 	}
 	.card:hover {

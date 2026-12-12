@@ -37,4 +37,14 @@
 		margin: 0 40px;
 		border-radius: 10px;
 	}
+
+	@media (max-width: 40rem) {
+		.portrait {
+			float: none;
+			display: block;
+			width: 100%;
+			height: auto;
+			margin: 0 0 1em;
+		}
+	}
 </style>
