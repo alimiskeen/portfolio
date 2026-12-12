@@ -1,5 +1,7 @@
 import { projects } from '$lib/projects/projectDatabase.js';
 
+export const prerender = true;
+
 const SITE = 'https://alimiskeen.com';
 const pages = [
 	'/',

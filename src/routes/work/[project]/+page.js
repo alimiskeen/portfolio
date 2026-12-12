@@ -14,6 +14,10 @@ const moved = {
 	perchingdrone: 'perching'
 };
 
+// Nothing links to the old addresses, so list them for the build
+export const entries = () =>
+	[...Object.keys(projects), ...Object.keys(moved)].map((project) => ({ project }));
+
 export async function load({ params }) {
 	if (Object.hasOwn(moved, params.project)) {
 		throw redirect(301, `/work/${moved[params.project]}`);
