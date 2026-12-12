@@ -1,4 +1,4 @@
-// Geometry for the home page rover. Lengths are in wheel radii, y points up, angles are radians.
+// Geometry for the rover. Lengths are in wheel radii, y points up, angles are radians.
 
 /** @typedef {[number, number]} Point */
 
