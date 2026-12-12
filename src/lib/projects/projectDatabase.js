@@ -7,6 +7,7 @@ import Arms from './Arms.svelte';
 import Aquatic from './Aquatic.svelte';
 import Rgb from './Rgb.svelte';
 import Perching from './Perching.svelte';
+import Designs from './Designs.svelte';
 
 export const projects = {
 	portfolio: {
@@ -72,5 +73,12 @@ export const projects = {
 		tags: ['ME', 'CS'],
 		picture: '/gghgfhf.jpg',
 		page: Perching
+	},
+	designs: {
+		url: 'designs',
+		title: 'Various Designs',
+		tags: ['ID', 'ME'],
+		picture: '/designs/robot.jpg',
+		page: Designs
 	}
 };

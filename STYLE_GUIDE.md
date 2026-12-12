@@ -19,17 +19,17 @@ An engineer's notebook: warm cream paper, black monospace type, real photos of r
 
 ## 2. Colors
 
-| Role             | Value                   | Contrast on cream | Use                                                                       |
-| ---------------- | ----------------------- | ----------------- | ------------------------------------------------------------------------- |
-| Page background  | `#fff8e8`               | -                 | Set once on `body` in `+layout.svelte`. Do not give pages their own.      |
-| Text             | `black`                 | 19.8              | Headings and body.                                                        |
-| Nav link         | `#414d38` (moss)        | 8.5               | Nav links. Also the choice if a new element needs a quiet accent.         |
-| Current nav link | `#5f6840` (light moss)  | 5.6               | Only the active nav link.                                                 |
-| Text link        | `rgb(114, 4, 4)`        | 11.4              | Links inside content, underlined.                                         |
-| Card glow        | `#b3a27b` (sand)        | 2.4               | Card hover shadow only. Too faint for text or borders that carry meaning. |
-| Label strip      | `white`                 | -                 | Behind text placed on a photo, with black text.                           |
-| Document panel   | `#f1f1f1`               | -                 | Behind the embedded resume PDF only.                                      |
-| Button hover     | `#000` with `#fff` text | -                 | Outline button hover.                                                     |
+| Role             | Value                   | Contrast on cream | Use                                                                                                                                  |
+| ---------------- | ----------------------- | ----------------- | ------------------------------------------------------------------------------------------------------------------------------------ |
+| Page background  | `#fff8e8`               | -                 | Set once on `body` in `+layout.svelte`. Do not give pages their own.                                                                 |
+| Text             | `black`                 | 19.8              | Headings and body.                                                                                                                   |
+| Nav link         | `#414d38` (moss)        | 8.5               | Nav links, and on Home the work button and the rover's body, flag and slider. Also the choice if a new element needs a quiet accent. |
+| Current nav link | `#5f6840` (light moss)  | 5.6               | Only the active nav link.                                                                                                            |
+| Text link        | `rgb(114, 4, 4)`        | 11.4              | Links inside content, underlined.                                                                                                    |
+| Card glow        | `#b3a27b` (sand)        | 2.4               | Card hover shadow only. Too faint for text or borders that carry meaning.                                                            |
+| Label strip      | `white`                 | -                 | Behind text placed on a photo, with black text.                                                                                      |
+| Document panel   | `#f1f1f1`               | -                 | Behind the embedded resume PDF only.                                                                                                 |
+| Button hover     | `#000` with `#fff` text | -                 | Outline button hover.                                                                                                                |
 
 Text needs at least 4.5:1 contrast, or 3:1 if it is 24px and up, or bold and 18.7px and up.
 
@@ -57,16 +57,16 @@ The only source is `colorCodes` in `src/lib/TagColors.js`. Import it. Never copy
 
 One family everywhere: `'Kode Mono', monospace`, loaded from Google Fonts in `+layout.svelte` with weights 400 to 700. It is inherited, so do not set `font-family`. Buttons need `font: inherit`.
 
-| Element           | Size                                                          | Weight | Notes                                                      |
-| ----------------- | ------------------------------------------------------------- | ------ | ---------------------------------------------------------- |
-| Page title (`h1`) | `clamp(2.5rem, 6vw, 4rem)`, `line-height: 1`                  | 700    | Use for new pages. Reaches the 64px used on Work.          |
-| Project title     | `min(3em, 12vw)` (48px)                                       | 700    | Rendered by `work/[project]/+page.svelte`.                 |
-| Home hero         | `8vw`                                                         | 700    | Home only.                                                 |
-| Section (`h2`)    | browser default (24px)                                        | 700    |                                                            |
-| Small head (`h3`) | browser default (18.7px)                                      | 700    |                                                            |
-| Lead paragraph    | `1.2em`                                                       | 400    | One per page, at the top of a project write-up.            |
-| Body              | 16px                                                          | 400    | Use `line-height: 1.6` for anything longer than two lines. |
-| Eyebrow           | `0.8rem`, uppercase, `letter-spacing: 0.14em`, `opacity: 0.7` | 400    | Small label above a page title. See Resume.                |
+| Element           | Size                                                          | Weight | Notes                                                                 |
+| ----------------- | ------------------------------------------------------------- | ------ | --------------------------------------------------------------------- |
+| Page title (`h1`) | `clamp(2.5rem, 6vw, 4rem)`, `line-height: 1`                  | 700    | Use for new pages. Reaches the 64px used on Work.                     |
+| Project title     | `min(3em, 12vw)` (48px)                                       | 700    | Rendered by `work/[project]/+page.svelte`.                            |
+| Home title        | `min(8vw, 6rem)`, `12vw` on phones                            | 700    | Home only. `line-height: 1.1`. Two lines on desktop, three on phones. |
+| Section (`h2`)    | browser default (24px)                                        | 700    |                                                                       |
+| Small head (`h3`) | browser default (18.7px)                                      | 700    |                                                                       |
+| Lead paragraph    | `1.2em`                                                       | 400    | One per page, at the top of a project write-up.                       |
+| Body              | 16px                                                          | 400    | Use `line-height: 1.6` for anything longer than two lines.            |
+| Eyebrow           | `0.8rem`, uppercase, `letter-spacing: 0.14em`, `opacity: 0.7` | 400    | Small label above a page title. See Resume.                           |
 
 Monospace runs wide. Keep headings short and check long project titles at 320px.
 
@@ -84,15 +84,16 @@ Monospace runs wide. Keep headings short and check long project titles at 320px.
 
 Reuse these. Do not build a second version.
 
-| Component      | File                                                   | Look                                                                                                                                                 |
-| -------------- | ------------------------------------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
-| Nav            | `src/routes/+layout.svelte`                            | Sticky, 5px backdrop blur, name on the right. `[ ]` brackets appear on hover and keyboard focus. To add a page, add to the `links` array.            |
-| Project card   | `src/routes/work/ProjectCard.svelte`                   | 320x240 photo, radius `1em`, white title strip on top, tags bottom right. Titles are cut at 52 characters.                                           |
-| Card tag       | `src/routes/work/Tags.svelte`                          | Category key, 24px, filled tab with rounded top corners.                                                                                             |
-| Filter button  | `src/routes/work/CategorySelector.svelte`              | Pill, 2px category border, black text. Fills with the category color on hover and when selected.                                                     |
-| Project tag    | `src/routes/work/[project]/LargeTags.svelte`           | Full category name in a filled pill.                                                                                                                 |
-| Outline button | `.download-link` in `src/routes/resume/+page.svelte`   | Pill (`999px`), `1px solid currentColor`, weight 600, padding `0.75rem 1rem`, inverts to black on hover. Copy this style for any new call to action. |
-| Write-up       | `.writeup` in `src/routes/work/[project]/+page.svelte` | Reading column for project pages. Styles `.summary`, `a`, `figure`, `figcaption`, `img`, `iframe` and `.gallery` (side-by-side figures).             |
+| Component      | File                                                      | Look                                                                                                                                                                                                                                                   |
+| -------------- | --------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| Nav            | `src/routes/+layout.svelte`                               | Sticky, 5px backdrop blur, name on the right. `[ ]` brackets appear on hover and keyboard focus. To add a page, add to the `links` array.                                                                                                              |
+| Project card   | `src/routes/work/ProjectCard.svelte`                      | 320x240 photo, radius `1em`, white title strip on top, tags bottom right. Titles are cut at 52 characters.                                                                                                                                             |
+| Card tag       | `src/routes/work/Tags.svelte`                             | Category key, 24px, filled tab with rounded top corners.                                                                                                                                                                                               |
+| Filter button  | `src/routes/work/CategorySelector.svelte`                 | Pill, 2px category border, black text. Fills with the category color on hover and when selected.                                                                                                                                                       |
+| Project tag    | `src/routes/work/[project]/LargeTags.svelte`              | Full category name in a filled pill.                                                                                                                                                                                                                   |
+| Outline button | `.download-link` in `src/routes/resume/+page.svelte`      | Pill (`999px`), `1px solid currentColor`, weight 600, padding `0.75rem 1rem`, inverts to black on hover. Copy this style for any new call to action. Home has a larger one for the work page: half the container, `2px` border, moss instead of black. |
+| Rover          | `src/routes/Rover.svelte`, geometry in `src/lib/rover.js` | Home only. Black line drawing with cream cut-outs and moss parts, on hatched ground. Drag it or use the slider. Run `npm test` after changing the geometry.                                                                                            |
+| Write-up       | `.writeup` in `src/routes/work/[project]/+page.svelte`    | Reading column for project pages. Styles `.summary`, `a`, `figure`, `figcaption`, `img`, `iframe` and `.gallery` (side-by-side figures).                                                                                                               |
 
 Corner radius: `10px` for photos, `1em` for cards, `999px` for pills and buttons.
 
@@ -100,7 +101,7 @@ Shadows: the sand glow on card hover, and `0 1rem 3rem rgb(0 0 0 / 12%)` under a
 
 ## 7. Motion and states
 
-- The only movement is a hovered card rising `0.5em` over `0.2s`. Keep new motion that small, and turn it off under `@media (prefers-reduced-motion: reduce)`.
+- The only movement is a hovered card rising `0.5em` over `0.2s`, and the rover driving in once when Home opens. Keep new motion as small as the card, and turn it off under `@media (prefers-reduced-motion: reduce)`.
 - Anything that changes on `:hover` needs the same change on `:focus-visible`.
 - Never remove the browser's focus outline.
 - Use `<a>` to go somewhere and `<button type="button">` to do something. Toggles also need `aria-pressed`.
@@ -117,7 +118,7 @@ Shadows: the sand glow on card hover, and `0 1rem 3rem rgb(0 0 0 / 12%)` under a
 
 ## 9. Voice
 
-- First person, friendly and direct: "Welcome!", "Reach Out!", "Contact me!".
+- First person, friendly and direct: "Reach Out!", "Contact me!".
 - One exclamation mark at most in a heading, none in body text.
 - Name the material, the tool, the number. Avoid words like "innovative" or "passionate".
 - Never invent facts, figures or roles. Ask the user.
@@ -128,18 +129,15 @@ Shadows: the sand glow on card hover, and `0 1rem 3rem rgb(0 0 0 / 12%)` under a
 
 Known inconsistencies in the current site. Leave them unless asked, and do not spread them.
 
-| Where                 | Issue                                                              | Use instead                             |
-| --------------------- | ------------------------------------------------------------------ | --------------------------------------- |
-| Contact, Certificates | Fixed `5em` and `4em` titles, `70%` width                          | Title and container in 4 and 5          |
-| About, project header | `80%` width                                                        | Container in section 5                  |
-| Contact               | `h3` used to make plain details bold                               | `<p>` with a weight                     |
-| Home                  | Hobbies and Interests is a second `h1`                             | One `h1` per page, then `h2`            |
-| Home, Hobbies         | List text is centered but its bullets stay at the left edge        | Left-aligned list in a column           |
-| Project card          | Photos wider than 4:3 are squashed (`Designs-12.jpg` is the worst) | `height: 100%` with `object-fit: cover` |
-| Nav                   | No background color, so links are hard to read over photos         | Check nav contrast when scrolling       |
-| Filter button         | Selected gray and red use white 16px text, just under 4.5:1        | Section 2 contrast rule                 |
-| Work                  | A filter with no matches shows a blank area                        | Always write an empty state             |
-| About, projects       | "Lorem ipsum" and "Not yet populated!"                             | Real content, or hide the page          |
+| Where          | Issue                                                              | Use instead                             |
+| -------------- | ------------------------------------------------------------------ | --------------------------------------- |
+| Contact        | Fixed `5em` title, `70%` width                                     | Title and container in 4 and 5          |
+| Project header | `80%` width                                                        | Container in section 5                  |
+| Contact        | `h3` used to make plain details bold                               | `<p>` with a weight                     |
+| Project card   | Photos wider than 4:3 are squashed (`Designs-12.jpg` is the worst) | `height: 100%` with `object-fit: cover` |
+| Nav            | No background color, so links are hard to read over photos         | Check nav contrast when scrolling       |
+| Filter button  | Selected gray and red use white 16px text, just under 4.5:1        | Section 2 contrast rule                 |
+| Work           | A filter with no matches shows a blank area                        | Always write an empty state             |
 
 ## 11. Code rules that affect style
 
