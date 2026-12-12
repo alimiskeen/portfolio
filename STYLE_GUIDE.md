@@ -125,6 +125,7 @@ Shadows: the sand glow on card hover, and `0 1rem 3rem rgb(0 0 0 / 12%)` under a
 - Never invent facts, figures or roles. Ask the user.
 - Use sentence case for new headings. Nav labels are one or two words.
 - Browser tab titles: `Ali's <Page>`, or `Project: <title>` for projects. Every page needs one.
+- Every page also needs its own search description (`<meta name="description">`): 120 to 155 characters saying what is on the page. Projects keep theirs in `projectDatabase.js`.
 
 ## 10. Do not copy
 
@@ -151,6 +152,7 @@ Starting point for a new page:
 ```svelte
 <svelte:head>
 	<title>Ali's Page</title>
+	<meta name="description" content="What is on this page." />
 </svelte:head>
 
 <main>
@@ -185,4 +187,4 @@ For a project page, use the template in `.claude/skills/project-writeup/SKILL.md
 3. No sideways scrolling at 320px and 375px, and it looks right at 1280px.
 4. Tab through it: everything clickable is reachable and visibly focused.
 5. Text meets the contrast rule in section 2.
-6. The page has a tab title, one `h1` and useful alt text.
+6. The page has a tab title, a search description, one `h1` and useful alt text.

@@ -49,6 +49,10 @@
 
 <svelte:head>
 	<title>Ali's Contact</title>
+	<meta
+		name="description"
+		content="Contact Ali Almiskeen, a mechanical engineer and designer. Call, email or read my resume. Ask me about a project, a part or a job."
+	/>
 </svelte:head>
 
 <svelte:window on:resize={() => visit(here, 0)} />

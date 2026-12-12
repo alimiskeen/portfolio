@@ -5,6 +5,7 @@
 
 <svelte:head>
 	<title>Project: {data.title}</title>
+	<meta name="description" content={data.description} />
 </svelte:head>
 
 <div class="header">

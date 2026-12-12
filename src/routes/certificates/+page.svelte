@@ -26,6 +26,10 @@
 
 <svelte:head>
 	<title>Ali's Certificates</title>
+	<meta
+		name="description"
+		content="Ali Almiskeen’s Udemy certificates in design thinking, web development and Python programming, each with a link to verify it."
+	/>
 </svelte:head>
 
 <main>

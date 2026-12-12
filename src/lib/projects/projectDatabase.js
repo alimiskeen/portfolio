@@ -12,6 +12,8 @@ import Designs from './Designs.svelte';
 export const projects = {
 	portfolio: {
 		url: 'portfolio',
+		description:
+			'How I built this portfolio with HTML, CSS, JavaScript and Svelte, what I learned along the way, and how AI tools helped me finish it.',
 		title: 'This Website!',
 		tags: ['CS', 'GD'],
 		picture: '/code-snippit.png',
@@ -19,6 +21,8 @@ export const projects = {
 	},
 	carbon: {
 		url: 'carbon',
+		description:
+			'A lightweight rocker-bogie suspension with hollow carbon fiber arms, made for a NASA Robotic Mining Competition robot. See the molds, layup and assembly.',
 		title: 'Carbon Fiber Rocker-Bogie',
 		tags: ['ME', 'MFE'],
 		picture: '/Designs-39.jpg',
@@ -26,6 +30,8 @@ export const projects = {
 	},
 	bucket: {
 		url: 'bucket',
+		description:
+			'A rotating bucket drum that mines regolith for a NASA Robotic Mining Competition robot. It digs spinning one way and empties spinning the other.',
 		title: 'Bucket Drum Digger Design',
 		tags: ['ME', 'MFE'],
 		picture: '/Designs-09.jpg',
@@ -33,6 +39,8 @@ export const projects = {
 	},
 	charger: {
 		url: 'charger',
+		description:
+			'A desk stand that holds a phone upright while it charges wirelessly. One version holds the phone on a ledge, the other with magnets.',
 		title: 'Wireless Charger phone stand',
 		tags: ['ME', 'ID', 'BLZ'],
 		picture: '/20230523_220003.jpg',
@@ -40,6 +48,8 @@ export const projects = {
 	},
 	ballast: {
 		url: 'ballast',
+		description:
+			'A compact ballast system that lets a drone travel underwater. A one-way chain drives a syringe, and an encoder tracks how much water it holds.',
 		title: 'Ballast System using a one-way chain and a syringe',
 		tags: ['ME'],
 		picture: '/syringe.jpg',
@@ -47,6 +57,8 @@ export const projects = {
 	},
 	arms: {
 		url: 'arms',
+		description:
+			'Thin aluminum sliding arms that extend the bucket drum digger on a NASA Robotic Mining Competition robot, then lock with a spring-loaded pin.',
 		title: 'Aluminum Extendable Arms',
 		tags: ['ME', 'MFE'],
 		picture: '/Designs-12.jpg',
@@ -54,6 +66,8 @@ export const projects = {
 	},
 	aquatic: {
 		url: 'aquatic',
+		description:
+			'A design for a four-propeller drone that flies and travels underwater. Four syringes take in water to sink, then shift it to keep the drone level.',
 		title: 'Development of an Unmanned Aerial-Aquatic Drone with Buoyancy Control',
 		tags: ['ME'],
 		picture: '/Capture1.jpg',
@@ -61,6 +75,8 @@ export const projects = {
 	},
 	rgb: {
 		url: 'rgb',
+		description:
+			'A room ceiling covered in LED strips, where every light can be set to its own color. It runs moving patterns and can react to live stream events.',
 		title: 'RGB Ceiling Project',
 		tags: ['ME', 'CS'],
 		picture: '/IMG_20200411_224951.jpg',
@@ -68,6 +84,8 @@ export const projects = {
 	},
 	perching: {
 		url: 'perching',
+		description:
+			'A six-propeller drone designed to grip a power line and recharge from it. It collects over 120 times more power than the version before it.',
 		title:
 			'Design and Evaluation of an Enhanced Perching Hexacopter Drone for Harvesting Energy from Power Lines',
 		tags: ['ME', 'CS'],
@@ -76,6 +94,8 @@ export const projects = {
 	},
 	designs: {
 		url: 'designs',
+		description:
+			'Smaller designs by Ali Almiskeen: a balloon-powered boat, a two-wheeled robot with an arm, a cup with a hollow handle, a robot wheel mount and more.',
 		title: 'Various Designs',
 		tags: ['ID', 'ME'],
 		picture: '/designs/robot.jpg',

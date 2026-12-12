@@ -26,6 +26,10 @@
 
 <svelte:head>
 	<title>Ali's Work</title>
+	<meta
+		name="description"
+		content="Engineering and design projects by Ali Almiskeen, including a carbon fiber rover suspension, an aerial-aquatic drone and a perching hexacopter."
+	/>
 	<meta property="og:title" content="Ali Almiskeen's Projects" />
 	<meta
 		property="og:description"

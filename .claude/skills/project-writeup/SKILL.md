@@ -69,7 +69,9 @@ Replace the placeholder in the project's `.svelte` file, using this layout. Drop
 
 ## 4. Check the database entry
 
-Confirm `title`, `tags` and `picture` still fit what the user said. Tags must be keys of `colorCodes` in `src/lib/TagColors.js`. Suggest changes to an existing entry and wait for a yes before making them.
+Confirm `title`, `description`, `tags` and `picture` still fit what the user said. Tags must be keys of `colorCodes` in `src/lib/TagColors.js`. Suggest changes to an existing entry and wait for a yes before making them.
+
+`description` is the text search engines show: 120 to 155 characters, only facts from the page, different from every other project.
 
 For a new project, add the import and an entry whose `url` equals its key.
 

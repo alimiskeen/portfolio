@@ -38,6 +38,10 @@
 
 <svelte:head>
 	<title>Ali's Portfolio</title>
+	<meta
+		name="description"
+		content="I’m Ali Almiskeen, a mechanical engineer and designer. See the robots and drones I’ve worked on, my work history, and how to get in touch."
+	/>
 </svelte:head>
 
 <main>
