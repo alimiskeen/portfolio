@@ -1,4 +1,5 @@
 <script>
+	import Meta from '$lib/Meta.svelte';
 	const certificates = [
 		{
 			name: 'Design thinking',
@@ -24,13 +25,11 @@
 	];
 </script>
 
-<svelte:head>
-	<title>Ali's Certificates</title>
-	<meta
-		name="description"
-		content="Ali Almiskeen’s Udemy certificates in design thinking, web development and Python programming, each with a link to verify it."
-	/>
-</svelte:head>
+<Meta
+	title="Ali's Certificates"
+	shareTitle="Ali Almiskeen's Certificates"
+	description="Ali Almiskeen’s Udemy certificates in design thinking, web development and Python programming, each with a link to verify it."
+/>
 
 <main>
 	<h1>Certificates</h1>

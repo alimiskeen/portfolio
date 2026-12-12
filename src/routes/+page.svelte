@@ -1,4 +1,5 @@
 <script>
+	import Meta from '$lib/Meta.svelte';
 	import portrait from '$lib/portrait.jpg';
 	import Rover from './Rover.svelte';
 
@@ -36,13 +37,11 @@
 	];
 </script>
 
-<svelte:head>
-	<title>Ali's Portfolio</title>
-	<meta
-		name="description"
-		content="I’m Ali Almiskeen, a mechanical engineer and designer. See the robots and drones I’ve worked on, my work history, and how to get in touch."
-	/>
-</svelte:head>
+<Meta
+	title="Ali's Portfolio"
+	shareTitle="Ali Almiskeen, mechanical engineer and designer"
+	description="I’m Ali Almiskeen, a mechanical engineer and designer. See the robots and drones I’ve worked on, my work history, and how to get in touch."
+/>
 
 <main>
 	<header>

@@ -15,8 +15,9 @@ export const projects = {
 		description:
 			'How I built this portfolio with HTML, CSS, JavaScript and Svelte, what I learned along the way, and how AI tools helped me finish it.',
 		title: 'This Website!',
-		tags: ['CS', 'GD'],
+		tags: ['CS', 'GD', 'AI'],
 		picture: '/code-snippit.png',
+		share: '/share/portfolio.jpg',
 		page: Portfolio
 	},
 	carbon: {
@@ -26,6 +27,7 @@ export const projects = {
 		title: 'Carbon Fiber Rocker-Bogie',
 		tags: ['ME', 'MFE'],
 		picture: '/Designs-39.jpg',
+		share: '/share/carbon.jpg',
 		page: Carbon
 	},
 	bucket: {
@@ -35,6 +37,7 @@ export const projects = {
 		title: 'Bucket Drum Digger Design',
 		tags: ['ME', 'MFE'],
 		picture: '/Designs-09.jpg',
+		share: '/share/bucket.jpg',
 		page: Bucket
 	},
 	charger: {
@@ -44,6 +47,7 @@ export const projects = {
 		title: 'Wireless Charger phone stand',
 		tags: ['ME', 'ID', 'BLZ'],
 		picture: '/20230523_220003.jpg',
+		share: '/share/charger.jpg',
 		page: Charger
 	},
 	ballast: {
@@ -53,6 +57,7 @@ export const projects = {
 		title: 'Ballast System using a one-way chain and a syringe',
 		tags: ['ME'],
 		picture: '/syringe.jpg',
+		share: '/share/ballast.jpg',
 		page: Ballast
 	},
 	arms: {
@@ -62,6 +67,7 @@ export const projects = {
 		title: 'Aluminum Extendable Arms',
 		tags: ['ME', 'MFE'],
 		picture: '/Designs-12.jpg',
+		share: '/share/arms.jpg',
 		page: Arms
 	},
 	aquatic: {
@@ -71,6 +77,7 @@ export const projects = {
 		title: 'Development of an Unmanned Aerial-Aquatic Drone with Buoyancy Control',
 		tags: ['ME'],
 		picture: '/Capture1.jpg',
+		share: '/share/aquatic.jpg',
 		page: Aquatic
 	},
 	rgb: {
@@ -80,6 +87,7 @@ export const projects = {
 		title: 'RGB Ceiling Project',
 		tags: ['ME', 'CS'],
 		picture: '/IMG_20200411_224951.jpg',
+		share: '/share/rgb.jpg',
 		page: Rgb
 	},
 	perching: {
@@ -90,6 +98,7 @@ export const projects = {
 			'Design and Evaluation of an Enhanced Perching Hexacopter Drone for Harvesting Energy from Power Lines',
 		tags: ['ME', 'CS'],
 		picture: '/gghgfhf.jpg',
+		share: '/share/perching.jpg',
 		page: Perching
 	},
 	designs: {
@@ -99,6 +108,7 @@ export const projects = {
 		title: 'Various Designs',
 		tags: ['ID', 'ME'],
 		picture: '/designs/robot.jpg',
+		share: '/share/designs.jpg',
 		page: Designs
 	}
 };

@@ -1,11 +1,13 @@
 <script>
+	import Meta from '$lib/Meta.svelte';
 	import resumeUrl from '$lib/Oct 2026 Ali Almiskeen Resume.pdf?url';
 </script>
 
-<svelte:head>
-	<title>Ali's Resume</title>
-	<meta name="description" content="Ali Almiskeen's resume." />
-</svelte:head>
+<Meta
+	title="Ali's Resume"
+	shareTitle="Ali Almiskeen's Resume"
+	description="Resume of Ali Almiskeen, a mechanical engineer who has worked at LAM Research, Consolidated Precision Products and Collins Aerospace. View or download it."
+/>
 
 <main class="resume-page">
 	<header class="resume-header">

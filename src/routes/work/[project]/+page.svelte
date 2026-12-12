@@ -1,12 +1,15 @@
 <script>
+	import Meta from '$lib/Meta.svelte';
 	import LargeTags from './LargeTags.svelte';
 	export let data;
 </script>
 
-<svelte:head>
-	<title>Project: {data.title}</title>
-	<meta name="description" content={data.description} />
-</svelte:head>
+<Meta
+	title="Project: {data.title}"
+	shareTitle="{data.title} | Ali Almiskeen"
+	description={data.description}
+	image={data.share ?? data.picture}
+/>
 
 <div class="header">
 	<h1>{data.title}</h1>

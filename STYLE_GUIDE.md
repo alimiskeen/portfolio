@@ -45,6 +45,7 @@ The only source is `colorCodes` in `src/lib/TagColors.js`. Import it. Never copy
 | `EE`  | Electrical Engineering    | `rgb(224, 205, 28)` | `black`          |
 | `GD`  | Graphic Design            | `purple`            | `white`          |
 | `MFE` | Manufacturing Engineering | `red`               | `white`          |
+| `AI`  | AI Integration            | `#549ff0`           | `black`          |
 | `BLZ` | 🚀 Blitz Design           | `rgb(0, 255, 0)`    | `black`          |
 
 - `mainColor` is a fill or a border. `secondaryColor` is the text on that fill.
@@ -84,17 +85,18 @@ Monospace runs wide. Keep headings short and check long project titles at 320px.
 
 Reuse these. Do not build a second version.
 
-| Component      | File                                                        | Look                                                                                                                                                                                                                                                   |
-| -------------- | ----------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
-| Nav            | `src/routes/+layout.svelte`                                 | Sticky, 5px backdrop blur, name on the right. `[ ]` brackets appear on hover and keyboard focus. To add a page, add to the `links` array, and to `src/routes/sitemap.xml/+server.js`.                                                                  |
-| Project card   | `src/routes/work/ProjectCard.svelte`                        | 320x240 photo, radius `1em`, white title strip on top, tags bottom right. Titles are cut at 52 characters.                                                                                                                                             |
-| Card tag       | `src/routes/work/Tags.svelte`                               | Category key, 24px, filled tab with rounded top corners.                                                                                                                                                                                               |
-| Filter button  | `src/routes/work/CategorySelector.svelte`                   | Pill, 2px category border, black text. Fills with the category color on hover and when selected.                                                                                                                                                       |
-| Project tag    | `src/routes/work/[project]/LargeTags.svelte`                | Full category name in a filled pill.                                                                                                                                                                                                                   |
-| Outline button | `.download-link` in `src/routes/resume/+page.svelte`        | Pill (`999px`), `1px solid currentColor`, weight 600, padding `0.75rem 1rem`, inverts to black on hover. Copy this style for any new call to action. Home has a larger one for the work page: half the container, `2px` border, moss instead of black. |
-| Rover          | `src/lib/RoverScene.svelte`, geometry in `src/lib/rover.js` | Black line drawing with cream cut-outs and moss parts, on hatched ground. Home (`src/routes/Rover.svelte`) lets visitors drag it or use a slider. On Contact it drives to the sign you point at. Run `npm test` after changing the geometry.           |
-| Signpost       | `src/routes/contact/+page.svelte`                           | Contact only. Cream board, `3px` black border, radius `10px`, on an `8px` black post. Fills with moss on hover and focus. On phones the signs stack on one post.                                                                                       |
-| Write-up       | `.writeup` in `src/routes/work/[project]/+page.svelte`      | Reading column for project pages. Styles `.summary`, `a`, `figure`, `figcaption`, `img`, `iframe` and `.gallery` (side-by-side figures).                                                                                                               |
+| Component      | File                                                        | Look                                                                                                                                                                                                                                                                                                                                                                                        |
+| -------------- | ----------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Nav            | `src/routes/+layout.svelte`                                 | Sticky, 5px backdrop blur, name on the right. `[ ]` brackets appear on hover and keyboard focus. On phones (`40rem` and under, or a phone on its side) the links move into a side menu, opened by an outline Menu button. It is a native `<dialog>`, which handles focus and Escape. To add a page, add to the `links` array, which fills both, and to `src/routes/sitemap.xml/+server.js`. |
+| Footer         | `src/routes/+layout.svelte`                                 | On every page, so pages should not add their own. `1px` black line on top, name on the left, LinkedIn text link on the right. Stays at the bottom of the window on short pages.                                                                                                                                                                                                             |
+| Project card   | `src/routes/work/ProjectCard.svelte`                        | 320x240 photo, radius `1em`, white title strip on top, tags bottom right. Titles are cut at 52 characters.                                                                                                                                                                                                                                                                                  |
+| Card tag       | `src/routes/work/Tags.svelte`                               | Category key, 24px, filled tab with rounded top corners.                                                                                                                                                                                                                                                                                                                                    |
+| Filter button  | `src/routes/work/CategorySelector.svelte`                   | Pill, 2px category border, black text. Fills with the category color on hover and when selected.                                                                                                                                                                                                                                                                                            |
+| Project tag    | `src/routes/work/[project]/LargeTags.svelte`                | Full category name in a filled pill.                                                                                                                                                                                                                                                                                                                                                        |
+| Outline button | `.download-link` in `src/routes/resume/+page.svelte`        | Pill (`999px`), `1px solid currentColor`, weight 600, padding `0.75rem 1rem`, inverts to black on hover. Copy this style for any new call to action. Home has a larger one for the work page: half the container, `2px` border, moss instead of black.                                                                                                                                      |
+| Rover          | `src/lib/RoverScene.svelte`, geometry in `src/lib/rover.js` | Black line drawing with cream cut-outs and moss parts, on hatched ground. Home (`src/routes/Rover.svelte`) lets visitors drag it or use a slider. On Contact it drives to the sign you point at. Run `npm test` after changing the geometry.                                                                                                                                                |
+| Signpost       | `src/routes/contact/+page.svelte`                           | Contact only. Cream board, `3px` black border, radius `10px`, on an `8px` black post. Fills with moss on hover and focus. On phones the signs stack on one post.                                                                                                                                                                                                                            |
+| Write-up       | `.writeup` in `src/routes/work/[project]/+page.svelte`      | Reading column for project pages. Styles `.summary`, `a`, `figure`, `figcaption`, `img`, `iframe` and `.gallery` (side-by-side figures).                                                                                                                                                                                                                                                    |
 
 Corner radius: `10px` for photos, `1em` for cards, `999px` for pills and buttons.
 
@@ -102,7 +104,7 @@ Shadows: the sand glow on card hover, and `0 1rem 3rem rgb(0 0 0 / 12%)` under a
 
 ## 7. Motion and states
 
-- The only movement is a hovered card rising `0.5em` over `0.2s`, the rover driving in once when Home or Contact opens, and the rover driving to a sign on Contact. Keep new motion as small as the card, and turn it off under `@media (prefers-reduced-motion: reduce)`.
+- The only movement is a hovered card rising `0.5em` over `0.2s`, the phone menu sliding in over `0.2s`, the rover driving in once when Home or Contact opens, and the rover driving to a sign on Contact. Keep new motion as small as the card, and turn it off under `@media (prefers-reduced-motion: reduce)`.
 - Anything that changes on `:hover` needs the same change on `:focus-visible`.
 - Never remove the browser's focus outline.
 - Use `<a>` to go somewhere and `<button type="button">` to do something. Toggles also need `aria-pressed`.
@@ -125,7 +127,10 @@ Shadows: the sand glow on card hover, and `0 1rem 3rem rgb(0 0 0 / 12%)` under a
 - Never invent facts, figures or roles. Ask the user.
 - Use sentence case for new headings. Nav labels are one or two words.
 - Browser tab titles: `Ali's <Page>`, or `Project: <title>` for projects. Every page needs one.
-- Every page also needs its own search description (`<meta name="description">`): 120 to 155 characters saying what is on the page. Projects keep theirs in `projectDatabase.js`.
+- Put `src/lib/Meta.svelte` on every page. It writes the tab title, the search description and the tags LinkedIn reads for its preview card.
+- `shareTitle` is the headline on LinkedIn. Use my full name there, since people see it away from the site.
+- Share pictures are 1200x627 JPGs in `static/share/`: cream background, title on the left, whole photo on the right, my name at the bottom. Pages without their own use the rover one. A project without a `share` uses its `picture`, which LinkedIn may crop.
+- Every page also needs its own search description: 120 to 155 characters saying what is on the page. Projects keep theirs in `projectDatabase.js`.
 
 ## 10. Do not copy
 
@@ -150,10 +155,11 @@ Known inconsistencies in the current site. Leave them unless asked, and do not s
 Starting point for a new page:
 
 ```svelte
-<svelte:head>
-	<title>Ali's Page</title>
-	<meta name="description" content="What is on this page." />
-</svelte:head>
+<script>
+	import Meta from '$lib/Meta.svelte';
+</script>
+
+<Meta title="Ali's Page" shareTitle="Ali Almiskeen's Page" description="What is on this page." />
 
 <main>
 	<h1>Page title</h1>
@@ -187,4 +193,4 @@ For a project page, use the template in `.claude/skills/project-writeup/SKILL.md
 3. No sideways scrolling at 320px and 375px, and it looks right at 1280px.
 4. Tab through it: everything clickable is reachable and visibly focused.
 5. Text meets the contrast rule in section 2.
-6. The page has a tab title, a search description, one `h1` and useful alt text.
+6. The page uses `Meta` with its own title, share title and description, and has one `h1` and useful alt text.

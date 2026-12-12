@@ -5,5 +5,6 @@ export const colorCodes = {
 	EE: { name: 'Electrical Engineering', mainColor: 'rgb(224, 205, 28)', secondaryColor: 'black' },
 	GD: { name: 'Graphic Design', mainColor: 'purple', secondaryColor: 'white' },
 	MFE: { name: 'Manufacturing Engineering', mainColor: 'red', secondaryColor: 'white' },
+	AI: { name: 'AI Integration', mainColor: '#549ff0', secondaryColor: 'black' },
 	BLZ: { name: '🚀 Blitz Design', mainColor: 'rgb(0, 255, 0)', secondaryColor: 'black', tag: '🚀' }
 };

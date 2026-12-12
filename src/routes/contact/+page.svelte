@@ -1,4 +1,5 @@
 <script>
+	import Meta from '$lib/Meta.svelte';
 	import { onMount } from 'svelte';
 	import { cubicOut } from 'svelte/easing';
 	import { tweened } from 'svelte/motion';
@@ -47,13 +48,11 @@
 	});
 </script>
 
-<svelte:head>
-	<title>Ali's Contact</title>
-	<meta
-		name="description"
-		content="Contact Ali Almiskeen, a mechanical engineer and designer. Call, email or read my resume. Ask me about a project, a part or a job."
-	/>
-</svelte:head>
+<Meta
+	title="Ali's Contact"
+	shareTitle="Contact Ali Almiskeen"
+	description="Contact Ali Almiskeen, a mechanical engineer and designer. Call, email or read my resume. Ask me about a project, a part or a job."
+/>
 
 <svelte:window on:resize={() => visit(here, 0)} />
 
