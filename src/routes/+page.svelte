@@ -130,7 +130,6 @@
 			</p>
 			<p class="buttons">
 				<a class="button" href="/contact">Contact me</a>
-				<a class="button" href="/resume">Read my resume</a>
 			</p>
 		</div>
 	</section>
