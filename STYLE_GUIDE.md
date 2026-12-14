@@ -56,7 +56,7 @@ The only source is `colorCodes` in `src/lib/TagColors.js`. Import it. Never copy
 
 ## 4. Type
 
-One family everywhere: `'Kode Mono', monospace`, served from `src/lib/fonts` by `+layout.svelte` with weights 400 to 700. The file has basic Latin letters only. It is inherited, so do not set `font-family`. Buttons need `font: inherit`.
+One family everywhere: `'Kode Mono', monospace`, served from `src/lib/fonts` by `+layout.svelte` with weights 400 to 700. The file has basic Latin letters only. Until it arrives, `Kode Mono Fallback` (Courier New at the same size) keeps the page from jumping. It is inherited, so do not set `font-family`. Buttons need `font: inherit`.
 
 | Element           | Size                                                          | Weight | Notes                                                                 |
 | ----------------- | ------------------------------------------------------------- | ------ | --------------------------------------------------------------------- |

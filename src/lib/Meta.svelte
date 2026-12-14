@@ -11,7 +11,7 @@
 	/** Path in static/, ideally 1200x627. */
 	export let image = '/share/home.jpg';
 
-	// Vercel also serves /Work and /index.html, so point those copies at the real page
+	// /index.html also loads, and some hosts ignore capitals, so point those copies at the real page
 	$: url = SITE + $page.url.pathname.toLowerCase().replace(/index\.html$/, '');
 </script>
 

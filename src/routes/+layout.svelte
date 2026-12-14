@@ -74,11 +74,20 @@
 		src: url('$lib/fonts/kode-mono.woff2') format('woff2');
 	}
 
+	/* Shown until Kode Mono arrives. Same letter width and line height, so the page does not jump. */
+	@font-face {
+		font-family: 'Kode Mono Fallback';
+		src: local('Courier New'), local('Liberation Mono'), local('Droid Sans Mono'), local('Menlo');
+		ascent-override: 98%;
+		descent-override: 30%;
+		line-gap-override: 0%;
+	}
+
 	:global(body) {
 		background-color: #fff8e8;
 		margin: 0;
 		min-height: 100dvh;
-		font-family: 'Kode Mono', monospace;
+		font-family: 'Kode Mono', 'Kode Mono Fallback', monospace;
 		overflow-x: hidden;
 	}
 

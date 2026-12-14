@@ -19,7 +19,7 @@ export const entries = () =>
 	[...Object.keys(projects), ...Object.keys(moved)].map((project) => ({ project }));
 
 export async function load({ params }) {
-	// Vercel serves /work/Carbon too, and this runs again in the browser
+	// Some hosts ignore capitals and serve /work/Carbon too, and this runs again in the browser
 	const project = params.project.toLowerCase();
 	if (Object.hasOwn(moved, project)) {
 		throw redirect(301, `/work/${moved[project]}`);
