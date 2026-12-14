@@ -19,11 +19,13 @@ export const entries = () =>
 	[...Object.keys(projects), ...Object.keys(moved)].map((project) => ({ project }));
 
 export async function load({ params }) {
-	if (Object.hasOwn(moved, params.project)) {
-		throw redirect(301, `/work/${moved[params.project]}`);
+	// Vercel serves /work/Carbon too, and this runs again in the browser
+	const project = params.project.toLowerCase();
+	if (Object.hasOwn(moved, project)) {
+		throw redirect(301, `/work/${moved[project]}`);
 	}
-	if (!Object.hasOwn(projects, params.project)) {
+	if (!Object.hasOwn(projects, project)) {
 		throw error(404, 'Page not found!');
 	}
-	return projects[params.project];
+	return projects[project];
 }

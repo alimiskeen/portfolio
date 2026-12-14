@@ -19,7 +19,8 @@
 		for the whole structure.
 	</p>
 	<p>
-		It was made for a robot in NASA's Robotic Mining Competition (RMC). The same robot carries a
+		It was made for the Utah Student Robotics team's 2019 to 2020 robot, which placed 2nd nationally
+		in NASA's Robotic Mining Competition (RMC), also called Lunabotics. The same robot carries a
 		<a href="/work/bucket">bucket drum digger</a> on
 		<a href="/work/arms">extendable aluminum arms</a>.
 	</p>

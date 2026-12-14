@@ -1,16 +1,17 @@
+<script>
+	import YouTube from '$lib/YouTube.svelte';
+</script>
+
 <article>
 	<p class="summary">
 		A room ceiling covered in LED strips, where every light can be set to its own color. It can fill
 		the room with one color or run moving patterns.
 	</p>
 	<figure>
-		<iframe
-			src="https://www.youtube-nocookie.com/embed/1w7tmo9yU0o"
+		<YouTube
+			id="1w7tmo9yU0o"
 			title="Video of the LED ceiling changing colors and running patterns"
-			loading="lazy"
-			allow="encrypted-media; picture-in-picture"
-			allowfullscreen
-		></iframe>
+		/>
 		<figcaption>The ceiling changing colors and running patterns.</figcaption>
 	</figure>
 

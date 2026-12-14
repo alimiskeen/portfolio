@@ -42,8 +42,9 @@
 
 {#key search}
 	<div class="container">
-		{#each projectTitles as project}
-			<ProjectCard {search} {...projects[project]} />
+		{#each projectTitles as project, i}
+			<!-- The first row is in view straight away -->
+			<ProjectCard {search} loading={i < 3 ? 'eager' : 'lazy'} {...projects[project]} />
 		{/each}
 	</div>
 {/key}

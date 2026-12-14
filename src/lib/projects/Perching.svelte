@@ -1,3 +1,7 @@
+<script>
+	import YouTube from '$lib/YouTube.svelte';
+</script>
+
 <article>
 	<p class="summary">
 		A six-propeller drone designed to grab onto a power line, switch off its motors and recharge
@@ -176,12 +180,6 @@
 	</p>
 
 	<h2>Video</h2>
-	<iframe
-		src="https://www.youtube-nocookie.com/embed/0xNHPTVdr3g"
-		title="Team video about the perching drone"
-		loading="lazy"
-		allow="encrypted-media; picture-in-picture"
-		allowfullscreen
-	></iframe>
+	<YouTube id="0xNHPTVdr3g" title="Team video about the perching drone" />
 	<p><a href="/perching-drone/report.pdf">Read the full report (PDF, 4.3 MB)</a></p>
 </article>

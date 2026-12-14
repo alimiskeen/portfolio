@@ -3,6 +3,8 @@
 
 	export let url = '#';
 	export let picture;
+	/** @type {'lazy' | 'eager'} */
+	export let loading = 'lazy';
 	export let title = 'Not a project!';
 	export let tags = ['ID', 'ME', 'CS'];
 
@@ -29,7 +31,7 @@
 
 <a href="/work/{url}">
 	<div class="card" class:hidden {title}>
-		<img src={picture} alt="" class="image" />
+		<img {loading} src={picture} alt="" width="320" height="240" class="image" />
 
 		<h3 class="title">{cardTitle}</h3>
 
@@ -58,6 +60,7 @@
 	}
 	.image {
 		width: 100%;
+		height: auto;
 		min-height: 100%;
 		position: absolute;
 		transform: translateX(-50%);

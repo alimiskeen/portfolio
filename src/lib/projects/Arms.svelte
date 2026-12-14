@@ -15,9 +15,10 @@
 
 	<h2>The problem</h2>
 	<p>
-		The robot was for NASA's Robotic Mining Competition (RMC), which limits how big a robot can be
-		at the start. The <a href="/work/bucket">bucket drum digger</a> needed to reach past that limit once
-		the robot was deployed.
+		The arms were made for the Utah Student Robotics team's 2019 to 2020 robot, which placed 2nd
+		nationally in NASA's Robotic Mining Competition (RMC), also called Lunabotics. The competition
+		limits how big a robot can be at the start. The <a href="/work/bucket">bucket drum digger</a> needed
+		to reach past that limit once the robot was deployed.
 	</p>
 	<p>
 		The arms had to be as thin as possible to fit within the robot's specifications, and still be

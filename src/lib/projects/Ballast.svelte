@@ -1,3 +1,7 @@
+<script>
+	import YouTube from '$lib/YouTube.svelte';
+</script>
+
 <article>
 	<p class="summary">
 		A ballast system that lets a drone travel underwater. It draws water into a syringe to make the
@@ -51,23 +55,11 @@
 
 	<h2>Demo</h2>
 	<figure>
-		<iframe
-			src="https://www.youtube-nocookie.com/embed/ULOETPBBdaI"
-			title="Demo: the chain moving the plunger along the syringe"
-			loading="lazy"
-			allow="encrypted-media; picture-in-picture"
-			allowfullscreen
-		></iframe>
+		<YouTube id="ULOETPBBdaI" title="Demo: the chain moving the plunger along the syringe" />
 		<figcaption>The chain moving the plunger.</figcaption>
 	</figure>
 	<figure>
-		<iframe
-			src="https://www.youtube-nocookie.com/embed/dxw63M4pK3Q"
-			title="Demo: the ballast system running with water"
-			loading="lazy"
-			allow="encrypted-media; picture-in-picture"
-			allowfullscreen
-		></iframe>
+		<YouTube id="dxw63M4pK3Q" title="Demo: the ballast system running with water" />
 		<figcaption>Running with water.</figcaption>
 	</figure>
 </article>

@@ -1,3 +1,7 @@
+<script>
+	import YouTube from '$lib/YouTube.svelte';
+</script>
+
 <article>
 	<p class="summary">
 		A digger designed to mine surface material on extraterrestrial bodies. It scoops up soil when it
@@ -19,7 +23,8 @@
 		design does all three with one rotating drum.
 	</p>
 	<p>
-		The digger is one part of a robot for NASA's Robotic Mining Competition (RMC). It is held by
+		The digger is one part of the Utah Student Robotics team's 2019 to 2020 robot, which placed 2nd
+		nationally in NASA's Robotic Mining Competition (RMC), also called Lunabotics. It is held by
 		<a href="/work/arms">extendable aluminum arms</a>, and the robot drives on a
 		<a href="/work/carbon">carbon fiber rocker-bogie</a>.
 	</p>
@@ -142,24 +147,18 @@
 		Spinning clockwise, the scoops cut into the ground one after another and the drum fills with
 		material.
 	</p>
-	<iframe
-		src="https://www.youtube-nocookie.com/embed/6LxCFTCZBrg"
+	<YouTube
+		id="6LxCFTCZBrg"
 		title="Digging demo: the drum digging into light-colored soil in a test pit"
-		loading="lazy"
-		allow="encrypted-media; picture-in-picture"
-		allowfullscreen
-	></iframe>
+	/>
 
 	<h2>Emptying demo</h2>
 	<p>
 		At the dump site the drum spins the other way, counterclockwise, and the material pours back out
 		of each scoop in turn.
 	</p>
-	<iframe
-		src="https://www.youtube-nocookie.com/embed/N7nYW8fUGj0"
+	<YouTube
+		id="N7nYW8fUGj0"
 		title="Emptying demo: the raised drum spinning in reverse and dropping its soil"
-		loading="lazy"
-		allow="encrypted-media; picture-in-picture"
-		allowfullscreen
-	></iframe>
+	/>
 </article>

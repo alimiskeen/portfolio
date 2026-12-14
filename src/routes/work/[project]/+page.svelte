@@ -1,7 +1,11 @@
 <script>
 	import Meta from '$lib/Meta.svelte';
+	import { projects } from '$lib/projects/projectDatabase.js';
 	import LargeTags from './LargeTags.svelte';
 	export let data;
+
+	const all = Object.values(projects);
+	$: next = all[(all.findIndex(({ url }) => url === data.url) + 1) % all.length];
 </script>
 
 <Meta
@@ -27,6 +31,8 @@
 	<svelte:component this={data.page} />
 </div>
 
+<p class="next">Next project: <a href="/work/{next.url}">{next.title}</a></p>
+
 <style>
 	.header {
 		width: 80%;
@@ -35,6 +41,15 @@
 	}
 	.header h1 {
 		font-size: min(3em, 12vw);
+	}
+
+	.next {
+		width: min(100% - 2rem, 45rem);
+		margin: 0 auto 5em;
+		line-height: 1.6;
+	}
+	.next a {
+		color: rgb(114, 4, 4);
 	}
 
 	/* :global because the write-ups in src/lib/projects are separate components */

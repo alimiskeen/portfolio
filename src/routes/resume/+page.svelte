@@ -1,6 +1,80 @@
 <script>
 	import Meta from '$lib/Meta.svelte';
-	import resumeUrl from '$lib/Oct 2026 Ali Almiskeen Resume.pdf?url';
+
+	const resumeUrl = '/resume.pdf';
+
+	const jobs = [
+		{
+			dates: 'Aug 2025 to Aug 2026',
+			company: 'LAM Research',
+			role: 'Mechanical test engineer, contract',
+			work: [
+				'Designed a compact sensor recorder in Siemens NX for cleanroom testing. It replaced bulky laptop setups and their software licenses.',
+				'Redesigned a baffle’s airflow, so a repair takes a $9 part instead of a $305 circuit board assembly.',
+				'Sourced and tested replacement temperature sensors, saving $277k.'
+			]
+		},
+		{
+			dates: 'May 2024 to Aug 2025',
+			company: 'Consolidated Precision Products',
+			role: 'Mechanical design engineer',
+			work: [
+				'Designed a locking fixture from CNC-machined and 3D-printed parts that standardized how casting cores are assembled.',
+				'Set up the company-wide SolidWorks PDM system.',
+				'3D-scanned cast parts and ran a factory-floor pilot for tracking defects.'
+			]
+		},
+		{
+			dates: 'Aug 2023 to May 2024',
+			company: 'American Trailer Works',
+			role: 'Mechanical engineer and BOM specialist',
+			work: [
+				'Built a tool that cut bill of materials lead time from 240 hours to 96 for a time-critical task.',
+				'Checked high-load designs with hand calculations and finite element analysis (FEA).'
+			]
+		},
+		{
+			dates: 'Feb 2023 to Aug 2023',
+			company: 'Dometic Group',
+			role: 'Mechanical design engineer',
+			work: [
+				'Drew and toleranced parts for plastic injection molding.',
+				'Ran 1D and 3D tolerance stack-ups on mechanism assemblies, using PTC Creo.'
+			]
+		},
+		{
+			dates: 'Nov 2022 to Jan 2023',
+			company: 'LAM Research',
+			role: 'Mechanical test engineer',
+			work: [
+				'Ran flow balance and thermal tests on a coolant mixing manifold.',
+				'Used Python to analyze test data that was too large for the usual tools.'
+			]
+		},
+		{
+			dates: 'June 2022 to Sep 2022',
+			company: 'Collins Aerospace',
+			role: 'Mechanical drafting engineer',
+			work: [
+				'Led a drafting team on the CH-53 helicopter.',
+				'Drew flight-critical parts in Siemens NX, including ramp extensions and restraints.'
+			]
+		}
+	];
+
+	const skills = [
+		['Design and CAD', 'PTC Creo, SolidWorks, Siemens NX, mechanisms, actuators and linkages'],
+		[
+			'Analysis',
+			'Hand calculations, GD&T (ASME Y14.5), tolerance stack-ups, FEA, structural and thermal modeling'
+		],
+		['Making things', 'FDM and SLA 3D printing, machine shop tools, mill, welding, CNC'],
+		[
+			'Testing',
+			'Data acquisition (DAQ) systems and pressure, thermal, flow, humidity and dew point sensors'
+		],
+		['Programming and systems', 'Python, C++, C#, Arduino/C, MATLAB, PLM/PDM, Microsoft Suite']
+	];
 </script>
 
 <Meta
@@ -27,6 +101,46 @@
 				<a href={resumeUrl}>Open the resume</a> or download it above.
 			</p>
 		</object>
+	</section>
+
+	<section>
+		<h2>Experience</h2>
+		<p>From Feb 2022 to Aug 2025, I did these jobs as an employee of L&T Technology Services.</p>
+		<ul class="rows">
+			{#each jobs as { dates, company, role, work }}
+				<li>
+					<div><strong>{company}</strong><br />{role}<br />{dates}</div>
+					<ul>
+						{#each work as item}
+							<li>{item}</li>
+						{/each}
+					</ul>
+				</li>
+			{/each}
+		</ul>
+	</section>
+
+	<section>
+		<h2>Skills</h2>
+		<ul class="rows">
+			{#each skills as [name, list]}
+				<li><strong>{name}</strong><span>{list}</span></li>
+			{/each}
+		</ul>
+	</section>
+
+	<section>
+		<h2>Education</h2>
+		<ul class="rows">
+			<li>
+				<div><strong>University of Utah</strong><br />Fall 2016 to Spring 2021</div>
+				<div>
+					B.S. in mechanical engineering, with a minor in computer science. I was mechanical lead of
+					the Utah Student Robotics team, which placed 2nd nationally in NASA’s Lunabotics
+					challenge.
+				</div>
+			</li>
+		</ul>
 	</section>
 </main>
 
@@ -72,7 +186,8 @@
 		white-space: nowrap;
 	}
 
-	.download-link:hover {
+	.download-link:hover,
+	.download-link:focus-visible {
 		background: #000;
 		color: #fff;
 	}
@@ -92,6 +207,35 @@
 		border: 0;
 	}
 
+	section:not(.document) {
+		padding-top: 4rem;
+		line-height: 1.6;
+	}
+
+	h2 {
+		margin: 0 0 1rem;
+		line-height: 1.2;
+	}
+
+	.rows {
+		margin: 0;
+		padding: 0;
+		list-style: none;
+	}
+
+	.rows > li {
+		display: grid;
+		grid-template-columns: 1fr 2fr;
+		gap: 0.5rem 2rem;
+		padding: 1rem 0;
+		border-top: 1px solid black;
+	}
+
+	.rows ul {
+		margin: 0;
+		padding-left: 1.25rem;
+	}
+
 	.fallback {
 		margin: 0;
 		padding: 1rem;
@@ -102,6 +246,10 @@
 		.resume-header {
 			align-items: start;
 			flex-direction: column;
+		}
+
+		.rows > li {
+			grid-template-columns: 1fr;
 		}
 
 		object {

@@ -60,7 +60,7 @@ Replace the placeholder in the project's `.svelte` file, using this layout. Drop
 </article>
 ```
 
-- No `<style>` block: `src/routes/work/[project]/+page.svelte` styles every write-up, including `.summary`, figures, videos (`<iframe>`) and `<div class="gallery">` for side-by-side figures.
+- No `<style>` block: `src/routes/work/[project]/+page.svelte` styles every write-up, including `.summary`, figures, videos (`<YouTube id="..." title="..." />` from `$lib/YouTube.svelte`) and `<div class="gallery">` for side-by-side figures.
 - No `<h1>`, page title or tags: `src/routes/work/[project]/+page.svelte` already renders them.
 - Svelte 4 syntax only, no runes.
 - First person, plain and specific, about 200 to 400 words. Credit teammates for their work.
