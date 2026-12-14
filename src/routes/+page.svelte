@@ -8,7 +8,7 @@
 			years: '2025 to 2026',
 			company: 'LAM Research',
 			role: 'Mechanical test engineer',
-			result: 'Sourced and tested replacement temperature sensors, saving $277k in sourcing.'
+			result: 'Sourced and tested replacement temperature sensors, saving $277k.'
 		},
 		{
 			years: '2024 to 2025',
@@ -21,7 +21,7 @@
 			company: 'American Trailer Works',
 			role: 'Mechanical engineer',
 			result:
-				'Built a tool that cut bill of materials lead time from 240 hours to 96 for a time critical task.'
+				'Built a tool that cut bill of materials lead time from 240 hours to 96 for a time-critical task.'
 		},
 		{
 			years: '2023',
@@ -94,7 +94,7 @@
 	</section>
 
 	<section>
-		<a class="button work" href="/work">See my work</a>
+		<a class="button large" href="/work">See my work</a>
 	</section>
 
 	<section>
@@ -108,6 +108,10 @@
 				</li>
 			{/each}
 		</ul>
+	</section>
+
+	<section>
+		<a class="button large" href="/resume">See my resume</a>
 	</section>
 
 	<section class="split about">
@@ -207,7 +211,7 @@
 		color: #fff;
 	}
 
-	.work {
+	.large {
 		display: block;
 		box-sizing: border-box;
 		width: 50%;
@@ -221,8 +225,8 @@
 		text-align: center;
 	}
 
-	.work:hover,
-	.work:focus-visible {
+	.large:hover,
+	.large:focus-visible {
 		background: #414d38;
 	}
 
