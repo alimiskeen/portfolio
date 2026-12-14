@@ -8,7 +8,7 @@
 			years: '2025 to 2026',
 			company: 'LAM Research',
 			role: 'Mechanical test engineer',
-			result: 'Found and tested replacement temperature sensors, saving $277k in sourcing.'
+			result: 'Sourced and tested replacement temperature sensors, saving $277k in sourcing.'
 		},
 		{
 			years: '2024 to 2025',
@@ -20,7 +20,8 @@
 			years: '2023 to 2024',
 			company: 'American Trailer Works',
 			role: 'Mechanical engineer',
-			result: 'Built a tool that cut bill of materials lead time from 240 hours to 96.'
+			result:
+				'Built a tool that cut bill of materials lead time from 240 hours to 96 for a time critical task.'
 		},
 		{
 			years: '2023',
