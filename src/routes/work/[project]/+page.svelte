@@ -68,7 +68,8 @@
 		margin: 2em 0;
 	}
 	.writeup :global(img),
-	.writeup :global(iframe) {
+	.writeup :global(iframe),
+	.writeup :global(video) {
 		display: block;
 		width: 100%;
 		height: auto;

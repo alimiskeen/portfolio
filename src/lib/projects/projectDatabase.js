@@ -92,7 +92,7 @@ export const projects = {
 		title: 'RGB Ceiling Project',
 		tabTitle: 'RGB LED Ceiling Project',
 		tags: ['ME', 'CS'],
-		picture: '/IMG_20200411_224951.jpg',
+		picture: '/rgb-ceiling/window.jpg',
 		share: '/share/rgb.jpg',
 		page: Rgb
 	},

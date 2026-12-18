@@ -51,13 +51,17 @@
 			</figcaption>
 		</figure>
 		<figure>
-			<img
-				src="/rgb-ceiling/window.jpg"
-				alt="Upstairs window glowing blue at dusk, with rows of ceiling lights visible inside"
-				width="875"
-				height="746"
-				loading="lazy"
-			/>
+			<video
+				src="/rgb-ceiling/outside.mp4"
+				poster="/rgb-ceiling/outside-poster.jpg"
+				aria-label="Upstairs window glowing blue at dusk, zooming out to show the whole house"
+				width="1080"
+				height="1920"
+				preload="none"
+				muted
+				controls
+				playsinline
+			></video>
 			<figcaption>The ceiling seen from outside.</figcaption>
 		</figure>
 	</div>
