@@ -40,6 +40,20 @@
 			<figcaption>From behind.</figcaption>
 		</figure>
 	</div>
+	<figure>
+		<video
+			src="/designs/boat.mp4"
+			poster="/designs/boat-video-poster.jpg"
+			aria-label="The gray boat with a black balloon on its nozzle, moving across a pink paddling pool"
+			width="1908"
+			height="1080"
+			preload="none"
+			muted
+			controls
+			playsinline
+		></video>
+		<figcaption>The boat running on a balloon in a paddling pool.</figcaption>
+	</figure>
 
 	<h2>Two-wheeled robot with an arm</h2>
 	<p>
