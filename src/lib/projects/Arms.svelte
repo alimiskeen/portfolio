@@ -90,13 +90,17 @@
 		</figure>
 	</div>
 	<figure>
-		<img
-			src="/extendable-arms/dig-test.jpg"
-			alt="Two people holding the arms at an angle while the drum digs into a wooden box of fine, dusty material"
+		<video
+			src="/extendable-arms/dig-test.mp4"
+			poster="/extendable-arms/dig-test.jpg"
+			aria-label="Two people holding the arms at an angle while the drum digs into a wooden box of fine, dusty material"
 			width="1080"
 			height="1080"
-			loading="lazy"
-		/>
-		<figcaption>Testing the prototype in a box of loose material.</figcaption>
+			preload="none"
+			muted
+			controls
+			playsinline
+		></video>
+		<figcaption>Testing the prototype in a box of regolith.</figcaption>
 	</figure>
 </article>
