@@ -8,6 +8,7 @@ import Aquatic from './Aquatic.svelte';
 import Rgb from './Rgb.svelte';
 import Perching from './Perching.svelte';
 import Designs from './Designs.svelte';
+import Sharelist from './Sharelist.svelte';
 
 /** `tabTitle` is the title in search results and the browser tab, when `title` is too long or vague. */
 export const projects = {
@@ -21,6 +22,16 @@ export const projects = {
 		picture: '/code-snippit.png',
 		share: '/share/portfolio.jpg',
 		page: Portfolio
+	},
+	sharelist: {
+		url: 'sharelist',
+		description:
+			'A web app I built with AI for families and friends: shared checklists with a price on every line, edited live by anyone with the link.',
+		title: 'Sharelist',
+		tabTitle: 'Sharelist: Live Shared Checklists with Costs',
+		tags: ['CS', 'AI'],
+		picture: '/sharelist/home.jpg',
+		page: Sharelist
 	},
 	carbon: {
 		url: 'carbon',

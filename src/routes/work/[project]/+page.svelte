@@ -79,6 +79,10 @@
 		aspect-ratio: 16 / 9;
 		border: 0;
 	}
+	.writeup :global(figure.narrow) {
+		max-width: 20rem;
+		margin: 2em auto;
+	}
 	.writeup :global(figcaption) {
 		margin-top: 0.5rem;
 	}
