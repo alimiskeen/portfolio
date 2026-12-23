@@ -7,7 +7,11 @@
 
 	const signs = [
 		{ href: 'tel:+12819177507', label: 'Call me', detail: '(281) 917-7507' },
-		{ href: 'mailto:alimiskeen@me.com', label: 'Email me', detail: 'alimiskeen@me.com' },
+		{
+			href: 'mailto:ali.almiskeen@outlook.com',
+			label: 'Email me',
+			detail: 'ali.almiskeen@outlook.com'
+		},
 		{ href: '/resume', label: 'Read my resume', detail: 'Open the PDF' }
 	];
 
